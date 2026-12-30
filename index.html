@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Привет!</title>
+<style>
+  :root { color-scheme: dark; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(circle at 20% 30%, #1d2671 0%, #0b0f1a 60%, #06080f 100%);
+    color: #eef2ff;
+    text-align: center;
+    padding: 24px;
+  }
+  main { max-width: 640px; }
+  h1 {
+    font-size: clamp(3rem, 10vw, 6rem);
+    background: linear-gradient(90deg, #7dd3fc, #c4b5fd, #f9a8d4);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 16px;
+  }
+  p { font-size: 1.2rem; line-height: 1.6; color: #b6c2e2; margin-bottom: 10px; }
+  .wave { display: inline-block; animation: wave 2.2s ease-in-out infinite; transform-origin: 70% 70%; }
+  @keyframes wave { 0% { transform: rotate(0); } 10% { transform: rotate(14deg); } 20% { transform: rotate(-8deg); } 30% { transform: rotate(14deg); } 40% { transform: rotate(-4deg); } 50% { transform: rotate(10deg); } 60% { transform: rotate(0); } 100% { transform: rotate(0); } }
+  footer { margin-top: 32px; font-size: .85rem; color: #5d6b8a; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Привет <span class="wave">👋</span></h1>
+  <p>Это мой первый сайт на GitHub Pages.</p>
+  <p>Здесь будет что-то большое и красивое. Пока — просто «привет» всему миру из интернета.</p>
+  <footer>Сделано с Алисой · 2026</footer>
+</main>
+</body>
+</html>
